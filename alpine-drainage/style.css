@@ -1,0 +1,74 @@
+@font-face {
+  font-family: "Fjalla One";
+  src: url("fonts/fjallaone-400.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-400.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("fonts/lato-700.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #26332b; font: 17px/1.55 "Lato", Arial, sans-serif; }
+a { color: #185743; text-underline-offset: 3px; }
+a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #b56000; outline-offset: 3px; }
+h1, h2 { font-family: "Fjalla One", Arial, sans-serif; font-weight: 400; line-height: 1.08; margin: 0 0 18px; }
+h2 { font-size: 2rem; }
+p { margin: 0 0 18px; }
+.in { width: calc(100% - 36px); max-width: 1120px; margin: 0 auto; }
+.preview-note { background: #eef0ed; color: #444; padding: 6px 18px; font: 12px/1.5 Arial, sans-serif; }
+.header { background: #fff; border-bottom: 1px solid #d5ddd5; }
+.header-in { padding: 16px 0 12px; }
+.brand { font: 31px/1 "Fjalla One", Arial, sans-serif; color: #154b3a; text-decoration: none; display: inline-block; }
+.brand span { font: 14px "Lato", Arial, sans-serif; color: #26332b; margin-left: 5px; }
+nav { display: flex; gap: 23px; margin-top: 12px; }
+nav a { color: #26332b; font-size: 15px; padding: 5px 0; }
+.intro { background: #e2e9df; }
+.intro-in { display: grid; }
+.intro-copy { padding: 35px 0 25px; }
+h1 { font-size: 3.15rem; max-width: 560px; }
+.intro-copy > p:not(.license) { font-size: 1.12rem; max-width: 450px; margin-bottom: 23px; }
+.button { display: inline-block; background: #f2bd45; color: #292519; font-weight: 700; padding: 13px 20px; border-radius: 4px; text-decoration: none; }
+.button:hover { background: #e6ad31; }
+.intro .license { margin: 22px 0 0; font-size: 14px; color: #3d4c40; line-height: 1.45; }
+.intro img { display: block; width: 100%; height: 310px; object-fit: cover; object-position: center 57%; }
+.services { padding: 42px 0; }
+ul { list-style: none; padding: 0; margin: 24px 0 0; }
+li { padding: 12px 0; border-bottom: 1px solid #d5ddd5; font-weight: 700; }
+.jobs { background: #184f3e; color: white; padding: 38px 0 40px; }
+.photos { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 18px 5px; }
+figure { margin: 0; flex: 0 0 76%; scroll-snap-align: start; }
+figure img { width: 100%; height: 340px; object-fit: cover; display: block; }
+.family { padding: 42px 0 30px; }
+.family p { max-width: 720px; }
+footer { background: #e2e9df; padding: 36px 0 40px; }
+.contact { display: grid; gap: 24px; }
+.mobile { font: 2.2rem/1.2 "Fjalla One", Arial, sans-serif; }
+address { font-style: normal; overflow-wrap: anywhere; }
+@media (min-width: 780px) {
+  .header-in { display: flex; justify-content: space-between; align-items: center; padding: 19px 0; }
+  nav { margin: 0; gap: 30px; }
+  .intro-in { grid-template-columns: 1.35fr .85fr; gap: 55px; align-items: stretch; }
+  .intro-copy { padding: 76px 0 60px; align-self: center; }
+  h1 { font-size: 4.6rem; }
+  .intro img { height: 500px; }
+  .services { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; padding: 65px 0; }
+  ul { margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 30px; }
+  .jobs { padding: 48px 0; }
+  .photos { width: calc(100% - 36px); max-width: 1120px; padding: 0; margin: auto; gap: 18px; }
+  figure { flex: 1; min-width: 0; }
+  figure img { height: 355px; }
+  .family { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; padding: 60px 0; }
+  .contact { grid-template-columns: 1.2fr .8fr; padding: 18px 0; }
+}
