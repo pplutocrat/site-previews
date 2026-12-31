@@ -1,0 +1,54 @@
+@font-face{font-family:"Domine";src:url("fonts/domine.woff") format("woff");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url("fonts/nunito.woff") format("woff");font-weight:200 1000;font-display:swap}
+:root{--pine:#1e3f34;--pine-d:#142c24;--lake:#2f5f7a;--sand:#f3efe6;--rust:#b5532a;--ink:#1f2421;--line:#ddd5c5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55}
+a{color:var(--lake)}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1060px,100% - 36px);margin-inline:auto}
+h1,h2{font-family:"Domine",Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(1.45rem,3.4vw,1.95rem)}
+.preview-note{background:#222;color:#ddd;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:5px 10px}
+.top{background:var(--pine);color:#fff}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+.brand{color:#fff;text-decoration:none;font-family:"Domine",serif;font-size:1.55rem;line-height:1.05}
+.brand span{display:block;font-family:"Nunito Sans",sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#d9c9a3;margin-top:3px}
+.top-phone{display:none;color:#fff;text-decoration:none;font-weight:700;font-size:1.25rem;border-bottom:2px solid #d9c9a3}
+.hero{background:var(--pine);color:#f4f0e6;padding:28px 0 40px}
+.hero-in{display:grid;gap:26px}
+.area{margin:0 0 10px;color:#d9c9a3;font-weight:700}
+h1{font-size:clamp(1.9rem,5.6vw,3rem);color:#fff}
+.lead{margin:0 0 22px;font-size:1.1rem;max-width:36em}
+.calls{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;background:var(--rust);color:#fff;text-decoration:none;font-weight:800;padding:13px 20px;font-size:1.1rem}
+.btn-alt{background:transparent;border:2px solid #f4f0e6;padding:11px 18px}
+.trane{background:#fff;padding:16px 18px;align-self:center;justify-self:start}
+.trane img{width:240px}
+.trane p{margin:8px 0 0;font-weight:700;color:var(--pine);text-align:center}
+.services{padding:40px 0}
+.svc-in{display:grid;gap:28px}
+.services ul{list-style:none;margin:0;padding:0}
+.services li{padding:9px 0 9px 20px;border-bottom:1px solid var(--line);position:relative}
+.services li::before{content:"";position:absolute;left:0;top:18px;width:8px;height:8px;background:var(--rust);border-radius:50%}
+.services h2{color:var(--pine)}
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0}
+.about-in{display:grid;gap:8px 30px}
+.about .yrs{font-family:"Domine",serif;font-size:3.4rem;color:var(--rust);margin:0;line-height:1}
+.contact{padding:38px 0 46px}
+.contact-in{display:grid;gap:26px}
+.contact .big{font-family:"Domine",serif;font-size:1.8rem;margin:0 0 8px}
+.contact .big a{color:var(--pine);text-decoration:none}
+.foot{background:var(--pine-d);color:#cfc6b4;padding:14px 0 80px;font-size:.92rem}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--rust);z-index:5}
+.callbar a{display:block;text-align:center;color:#fff;text-decoration:none;font-weight:800;font-size:1.2rem;padding:14px}
+@media (min-width:780px){
+ .top-phone{display:block}
+ .hero{padding:54px 0 60px}
+ .hero-in{grid-template-columns:1.5fr .8fr;align-items:center;gap:40px}
+ .svc-in{grid-template-columns:1fr 1fr;gap:60px}
+ .about-in{grid-template-columns:150px 1fr}
+ .contact-in{grid-template-columns:1fr 1fr;gap:60px}
+ .callbar{display:none}
+ .foot{padding-bottom:14px}
+}
