@@ -1,0 +1,85 @@
+@font-face{font-family:"Oswald";src:url("fonts/oswald.woff") format("woff");font-weight:200 700;font-display:swap}
+@font-face{font-family:"Franklin";src:url("fonts/franklin.woff") format("woff");font-weight:100 900;font-display:swap}
+
+:root{--maroon:#850128;--maroon-d:#5c011c;--steel:#e4e5e7;--steel-d:#b9bcc1;--ink:#1e1f22;--dark:#2b2d31}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f7f7f6;color:var(--ink);font-family:"Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17.5px;line-height:1.55}
+a{color:var(--maroon)}
+.wrap{width:min(1100px,100% - 36px);margin-inline:auto}
+h1,h2{font-family:"Oswald",Impact,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,3.6vw,2.2rem)}
+.preview-note{background:#1a1a1a;color:#ddd;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:5px 10px}
+
+.top{background:#fff;border-bottom:4px solid var(--maroon)}
+.top-in{display:flex;align-items:center;gap:22px;padding:10px 0}
+.logo img{display:block;width:190px;height:auto}
+.top nav{display:none;margin-left:auto;gap:22px}
+.top nav a{font-family:"Oswald",sans-serif;font-weight:500;text-transform:uppercase;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.top nav a:hover{color:var(--maroon)}
+.top-phone{display:none;font-family:"Oswald",sans-serif;font-weight:600;font-size:1.45rem;color:#fff;background:var(--maroon);text-decoration:none;padding:6px 14px}
+
+.hero{background:var(--dark);color:#fff;padding:32px 0 38px}
+.hero-in{display:grid;gap:26px}
+.tag{margin:0 0 10px;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#d6d7da;font-size:1rem}
+h1{font-size:clamp(2.3rem,7vw,4rem)}
+.lead{font-size:1.1rem;max-width:36em;margin:0 0 22px;color:#ececed}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.btn{display:inline-block;background:var(--maroon);color:#fff;text-decoration:none;font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.03em;font-size:1.3rem;padding:11px 22px;border-bottom:4px solid var(--maroon-d)}
+.hrs{color:#d6d7da}
+.certs{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:24px 0 0}
+.certs li{border:1px solid #7c7f86;padding:4px 10px;font-size:.92rem;color:#e4e5e7}
+.shop{margin:0}
+.shop img{display:block;width:100%;height:auto;border:5px solid #fff}
+
+.services{padding:44px 0}
+.svc-in{display:grid;gap:34px}
+.cols,.gm ul,.signs ul{margin:0;padding:0;list-style:none}
+.cols li,.gm li{padding:8px 0 8px 22px;border-bottom:1px solid #dcdcdc;position:relative}
+.cols li::before,.gm li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:4px;background:var(--maroon)}
+.gm{background:var(--steel);padding:22px 22px 14px;border-top:5px solid var(--maroon)}
+.gm-sub{margin:-6px 0 10px;font-style:italic;color:#444}
+.gm li{border-bottom-color:#c9cbce}
+
+.align{background:#fff;border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:44px 0}
+.align-in{display:grid;gap:28px}
+.signs{border:2px solid var(--ink);padding:18px 20px}
+.signs-h{font-family:"Oswald",sans-serif;text-transform:uppercase;font-size:1.25rem;margin:0 0 8px}
+.signs li{padding:6px 0 6px 20px;position:relative;border-bottom:1px dashed #ccc}
+.signs li:last-child{border-bottom:0}
+.signs li::before{content:"";position:absolute;left:0;top:15px;width:9px;height:9px;border-radius:50%;background:var(--maroon)}
+
+.about{padding:44px 0}
+.about-in{display:grid;gap:10px 36px}
+.about .yr{font-family:"Oswald",sans-serif;font-weight:700;font-size:4rem;line-height:1;color:var(--maroon);margin:0}
+
+.contact{background:var(--maroon);color:#fff;padding:42px 0}
+.contact h2{color:#fff}
+.contact-in{display:grid;gap:28px}
+.contact a{color:#fff}
+.btn.big{background:#fff;color:var(--maroon);border-bottom-color:#d9c3ca;font-size:1.8rem}
+.pay{margin:14px 0 0}
+address{font-style:normal;line-height:1.7;font-size:1.08rem}
+.contact table{border-collapse:collapse;margin-top:12px;width:100%;max-width:380px}
+.contact th,.contact td{text-align:left;padding:6px 0;border-top:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.35)}
+.contact td{text-align:right}
+.fb{display:inline-block;margin-top:12px}
+
+.foot{background:#1c1d20;color:#bfc1c5;font-size:.92rem;padding:16px 0 80px}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--maroon);border-top:3px solid #fff}
+.callbar a{display:block;text-align:center;color:#fff;text-decoration:none;font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;font-size:1.35rem;padding:12px}
+
+@media (min-width:640px){.cols{columns:2;column-gap:34px}.cols li{break-inside:avoid}}
+@media (min-width:800px){
+  .logo img{width:230px}
+  .top nav{display:flex}
+  .top-phone{display:block}
+  .hero{padding:54px 0 60px}
+  .hero-in{grid-template-columns:1.35fr 1fr;align-items:center;gap:46px}
+  .svc-in{grid-template-columns:1.2fr 1fr;gap:46px}
+  .align-in{grid-template-columns:1.3fr 1fr;gap:46px}
+  .about-in{grid-template-columns:170px 1fr}
+  .contact-in{grid-template-columns:1fr 1fr;gap:50px}
+  .callbar{display:none}
+  .foot{padding-bottom:16px}
+}
